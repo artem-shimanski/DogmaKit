@@ -1,6 +1,6 @@
 //
 // DogmaKit
-// SDE Version: 3698585, 2026-11-13T11:06:47Z
+// SDE Version: 3798390, 2026-12-08T11:07:20Z
 //
 
 import DogmaModels
@@ -3180,7 +3180,7 @@ extension EffectID {
 	public static let moduleAberrantOverdriveInjectorSystemActiveSpeedBurstEffect: EffectID = 13048
 	public static let moduleAberrantShieldBoostAmplifierShieldBoosterBonusEffectActivation: EffectID = 13049
 	public static let moduleAberrantDroneNavigationComputerBonusEffectActivation: EffectID = 13050
-	public static let moduleAberrantCapRechargerBonusEffectActivation: EffectID = 13051
+	public static let moduleAberrantCapRechargerBonusEffectActivationPostAssignment: EffectID = 13051
 	public static let eliteBonusGunshipArmorHitpoints2: EffectID = 13053
 	public static let subsystemBonusGallenteCore3WeaponAndSensorResistance: EffectID = 13054
 	public static let subsystemBonusCaldariCore3WeaponAndSensorResistance: EffectID = 13055
@@ -3195,6 +3195,22 @@ extension EffectID {
 	public static let shipSmallMissileExplosiveDmgCF: EffectID = 13075
 	public static let shipSmallMissileThermalDmgCF: EffectID = 13076
 	public static let roleBonusMaxActiveDronesAssign: EffectID = 13078
+	public static let cryostormSetModuleModAddSetRigGroup: EffectID = 13082
+	public static let cryostormOverloadHardeningBonusPostPercent: EffectID = 13083
+	public static let cryostormOverloadPainterBonusPostPercent: EffectID = 13084
+	public static let cryostormOverloadTrackingModuleBonusPostPercent: EffectID = 13085
+	public static let cryostormOverloadSensorModuleBonusPostPercent: EffectID = 13086
+	public static let cryostormOverloadRangeBonusPostPercent: EffectID = 13087
+	public static let cryostormOverloadSpeedFactorBonusPostPercent: EffectID = 13088
+	public static let cryostormOverloadArmorRepairBonusPostPercent: EffectID = 13089
+	public static let cryostormOverloadShieldBoostBonusPostPercent: EffectID = 13090
+	public static let cryostormOverloadDurationBonusPostPercent: EffectID = 13091
+	public static let rigCryostormPerModuleBonusPostMulSetCount: EffectID = 13092
+	public static let rigCryostormOverloadBonusModAddPerModule: EffectID = 13093
+	public static let rigCryostormOverloadBonusModAddModuleGroups: EffectID = 13094
+	public static let rigCryostormHeatDamageBonusModAddModuleGroups: EffectID = 13095
+	public static let adaptiveShieldHardener: EffectID = 13096
+	public static let systemCryostormOverloadBonus: EffectID = 13098
 	public static let characterDamageMissiles: EffectID = 20000
 	public static let naniteRepairPasteArmorDamageBonus: EffectID = 20001
 	public static let tacticalMode: EffectID = 20002

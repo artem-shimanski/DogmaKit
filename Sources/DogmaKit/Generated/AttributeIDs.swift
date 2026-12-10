@@ -1,6 +1,6 @@
 //
 // DogmaKit
-// SDE Version: 3698585, 2026-11-13T11:06:47Z
+// SDE Version: 3798390, 2026-12-08T11:07:20Z
 //
 
 import DogmaModels
@@ -2929,14 +2929,24 @@ extension AttributeID {
 	public static let moduleAberrantOverdriveActiveSpeedBoostAmount: AttributeID = 6481
 	public static let moduleAberrantShieldBoostAmplifierShieldBoosterBonusEffect: AttributeID = 6482
 	public static let moduleAberrantDroneNavigationComputerBonusEffect: AttributeID = 6483
-	public static let moduleAberrantCapRechargerBonusEffect: AttributeID = 6484
+	public static let moduleAberrantCapRechargerBonusEffectFAKE: AttributeID = 6484
 	public static let boosterDirectionalScannerRangeBonus: AttributeID = 6497
 	public static let boosterOverheatMicrowarpScramBenefits: AttributeID = 6498
 	public static let rigHiddenTurretDamageMultiplier: AttributeID = 6529
 	public static let rigHiddenMissileDamageMultiplier: AttributeID = 6530
 	public static let roleMaxActiveDronesAssign: AttributeID = 6535
-	public static let tacticalModes: AttributeID = 6536
-	public static let chargedArmorDamageMultiplierPostDiv: AttributeID = 6537
-	public static let fighterAbilityAttackMissileReductionExponent: AttributeID = 6538
-	public static let fighterAbilityMissilesDamageReductionExponent: AttributeID = 6539
+	public static let cryostormSetModule: AttributeID = 6539
+	public static let rigSetCryostormBonus: AttributeID = 6540
+	public static let rigSetCryostormMaxModules: AttributeID = 6541
+	public static let rigCryostormOverloadBonusPerModule: AttributeID = 6542
+	public static let rigCryostormOverloadBonus: AttributeID = 6543
+	public static let cryostormOverloadBonus: AttributeID = 6544
+	public static let rigCryostormHeatDamageBonus: AttributeID = 6545
+	public static let cryostormHeatDamageBonus: AttributeID = 6546
+	public static let systemCryostormOverloadBonus: AttributeID = 6548
+	public static let moduleAberrantCapacitorRechargeRatePostAssignmentHidden: AttributeID = 6557
+	public static let tacticalModes: AttributeID = 6558
+	public static let chargedArmorDamageMultiplierPostDiv: AttributeID = 6559
+	public static let fighterAbilityAttackMissileReductionExponent: AttributeID = 6560
+	public static let fighterAbilityMissilesDamageReductionExponent: AttributeID = 6561
 }

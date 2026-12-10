@@ -1,6 +1,6 @@
 //
 // DogmaKit
-// SDE Version: 3698585, 2026-11-13T11:06:47Z
+// SDE Version: 3798390, 2026-12-08T11:07:20Z
 //
 
 import DogmaModels
@@ -380,4 +380,6 @@ extension WarfareBuffID {
 	public static let pathToConquestMinmatarExplorerBuffWarpSpeedBonus: WarfareBuffID = 2707
 	public static let pathToConquestMinmatarEnforcerBuffSignatureRadiusReduction: WarfareBuffID = 2708
 	public static let pathToConquestMinmatarSoldierBuffTargetPainterStrength: WarfareBuffID = 2709
+	public static let volatileIceStormPerseveranceWarpSpeedBonus: WarfareBuffID = 2718
+	public static let volatileIceStormPerseveranceOverloadBonus: WarfareBuffID = 2719
 }

@@ -1,6 +1,6 @@
 //
 // DogmaKit
-// SDE Version: 3698585, 2026-11-13T11:06:47Z
+// SDE Version: 3798390, 2026-12-08T11:07:20Z
 //
 
 import DogmaModels

@@ -1,6 +1,6 @@
 //
 // DogmaKit
-// SDE Version: 3698585, 2026-11-13T11:06:47Z
+// SDE Version: 3798390, 2026-12-08T11:07:20Z
 //
 
 import DogmaModels
@@ -635,4 +635,5 @@ extension GroupID {
 	public static let conquestEngine: GroupID = 5198
 	public static let hybridDrone: GroupID = 5239
 	public static let cyberRigging: GroupID = 5251
+	public static let reactiveShieldHardener: GroupID = 5272
 }

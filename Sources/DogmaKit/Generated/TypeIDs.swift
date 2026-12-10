@@ -1,6 +1,6 @@
 //
 // DogmaKit
-// SDE Version: 3698585, 2026-11-13T11:06:47Z
+// SDE Version: 3798390, 2026-12-08T11:07:20Z
 //
 
 import DogmaModels
@@ -11138,7 +11138,7 @@ extension TypeID {
 	public static let vigilantTyrannosXystonLauncherRiggingLR1020: TypeID = 97923
 	public static let vigilantTyrannosXystonShieldRiggingSH1020: TypeID = 97924
 	public static let vigilantTyrannosXystonSynchronizationRiggingSY1020: TypeID = 97925
-	public static let imperialNavyStasisWebifier: TypeID = 97955
+	public static let compactImperialNavyStasisWebifier: TypeID = 97955
 	public static let imperialNavyWarpScrambler: TypeID = 97956
 	public static let imperialNavyWarpDisruptor: TypeID = 97957
 	public static let vigilantVitalOverdriveInjectorSystem: TypeID = 97974
@@ -11149,7 +11149,34 @@ extension TypeID {
 	public static let saropursuitBooster: TypeID = 98135
 	public static let saroforensicBooster: TypeID = 98136
 	public static let saroenforcementBooster: TypeID = 98137
-	public static let conquestSalvager: TypeID = 98168
+	public static let sversModifiedSalvager: TypeID = 98168
+	public static let basicBrainfreezeCerebralAccelerator: TypeID = 98229
+	public static let potentBrainfreezeCerebralAccelerator: TypeID = 98230
+	public static let extendedBrainfreezeCerebralAccelerator: TypeID = 98231
+	public static let wightstormSunyataBoosterI: TypeID = 98232
+	public static let wightstormSunyataBoosterII: TypeID = 98233
+	public static let wightstormSunyataBoosterIII: TypeID = 98234
+	public static let wightstormSunyataBoosterIV: TypeID = 98235
+	public static let wightstormNirvanaBoosterI: TypeID = 98236
+	public static let wightstormNirvanaBoosterII: TypeID = 98237
+	public static let wightstormNirvanaBoosterIII: TypeID = 98238
+	public static let wightstormNirvanaBoosterIV: TypeID = 98239
+	public static let wightstormRaptureBoosterI: TypeID = 98240
+	public static let wightstormRaptureBoosterII: TypeID = 98241
+	public static let wightstormRaptureBoosterIII: TypeID = 98242
+	public static let wightstormRaptureBoosterIV: TypeID = 98243
+	public static let wightstormCetanaBoosterI: TypeID = 98244
+	public static let wightstormCetanaBoosterII: TypeID = 98245
+	public static let wightstormCetanaBoosterIII: TypeID = 98246
+	public static let wightstormCetanaBoosterIV: TypeID = 98247
+	public static let wightstormVitarkaBoosterI: TypeID = 98248
+	public static let wightstormVitarkaBoosterII: TypeID = 98249
+	public static let wightstormVitarkaBoosterIII: TypeID = 98250
+	public static let wightstormVitarkaBoosterIV: TypeID = 98251
+	public static let wightstormManasikaraBoosterI: TypeID = 98252
+	public static let wightstormManasikaraBoosterII: TypeID = 98253
+	public static let wightstormManasikaraBoosterIII: TypeID = 98254
+	public static let wightstormManasikaraBoosterIV: TypeID = 98255
 	public static let imperialElectronicsBoosterI: TypeID = 98408
 	public static let imperialElectronicsBoosterII: TypeID = 98409
 	public static let imperialElectronicsBoosterIII: TypeID = 98410
@@ -11198,4 +11225,36 @@ extension TypeID {
 	public static let republicHardpointBoosterI: TypeID = 98453
 	public static let republicHardpointBoosterII: TypeID = 98454
 	public static let republicHardpointBoosterIII: TypeID = 98455
+	public static let cryonicThermalShieldHardener: TypeID = 98707
+	public static let cryonicThermalArmorHardener: TypeID = 98708
+	public static let cryonicTargetPainter: TypeID = 98709
+	public static let cryonicTrackingComputer: TypeID = 98710
+	public static let cryonicMissileGuidanceComputer: TypeID = 98711
+	public static let cryonicStasisWebifier: TypeID = 98712
+	public static let cryonicMediumArmorRepairer: TypeID = 98713
+	public static let cryonicMediumShieldBooster: TypeID = 98714
+	public static let cryonicLargeShieldBooster: TypeID = 98715
+	public static let cryonicMediumCapacitorBooster: TypeID = 98716
+	public static let cryonic10MNAfterburner: TypeID = 98717
+	public static let cryonicLargeArmorRepairer: TypeID = 98718
+	public static let cryonicXLargeShieldBooster: TypeID = 98719
+	public static let cryonicHeavyCapacitorBooster: TypeID = 98720
+	public static let cryonicSensorBooster: TypeID = 98721
+	public static let cryonic100MNAfterburner: TypeID = 98722
+	public static let mediumCryonicSynchronizer: TypeID = 98723
+	public static let largeCryonicSynchronizer: TypeID = 98724
+	public static let kattarsModifiedMediumCryonicSynchronizer: TypeID = 98725
+	public static let kattarsModifiedLargeCryonicSynchronizer: TypeID = 98726
+	public static let trueSansha100MNAfterburner: TypeID = 98816
+	public static let trueSanshaReactiveShieldHardener: TypeID = 98817
+	public static let trueSanshaMultispectrumShieldHardener: TypeID = 98823
+	public static let trueSanshaTrackingEnhancer: TypeID = 98824
+	public static let trueSanshaOverdriveInjector: TypeID = 98825
+	public static let trueSanshaSmallShieldExtender: TypeID = 98826
+	public static let trueSanshaMediumShieldExtender: TypeID = 98827
+	public static let trueSanshaLargeShieldExtender: TypeID = 98828
+	public static let kattarsModifiedTrackingDisruptor: TypeID = 98831
+	public static let imperialNavyStasisWebifier: TypeID = 98845
+	public static let darkCityInfrastructureHubDONOTTRANSLATE: TypeID = 99299
+	public static let darkCityControlTowerDONOTTRANSLATE: TypeID = 99316
 }
